@@ -1,0 +1,6 @@
+{
+  "name": "IN THE DARK (인 더 다크) - 2D 전술 총기 시뮬레이터",
+  "description": "실감나는 플래시라이트 시야 조명, 약실 챔버(+1) 시스템, 정밀 ADS 견착 조준, 반동 제어 엔진을 갖춘 초고퀄리티 탑다운 전술 슈팅 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
